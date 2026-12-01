@@ -4,6 +4,10 @@ I work on Roblox games, Luau tooling, and browser games. I focus on game QA and 
 
 ## Selected work
 
+### Orbit Workbench
+
+[Browse Orbit Workbench](https://github.com/samehmp4/orbit-workbench), an offline portfolio demo with a playable browser maze, a sample staff case queue, and a campaign dashboard.
+
 ### roblox-ts compiler
 
 A patch for [issue #3071](https://github.com/roblox-ts/roblox-ts/issues/3071) removes comments attached to TypeScript statements that disappear during compilation. It preserves Luau directives and standalone comments in the generated code.
