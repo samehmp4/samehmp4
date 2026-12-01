@@ -6,7 +6,7 @@
 
 Run your project's tests and build checks, import the results, and review them alongside playtest notes and screenshots. I use Orbit Workbench in the quickstart so you can follow the whole workflow on a real project.
 
-[Quickstart and screenshot](https://github.com/samehmp4/studio-fieldkit#quickstart) · [Download Release Desk 1.1.0](https://github.com/samehmp4/studio-fieldkit/releases/tag/v1.1.0)
+[Project overview and quickstart](https://github.com/samehmp4/studio-fieldkit) · [Latest Release Desk download](https://github.com/samehmp4/studio-fieldkit/releases/latest)
 
 ## More code
 
