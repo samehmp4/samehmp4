@@ -1,23 +1,19 @@
-# Sameh
+# Sameh Khuram
 
-I work on Roblox games, Luau tooling, and browser games. I focus on game QA and accessibility, with an emphasis on reproducible bugs and tests that catch regressions.
+**Roblox Game Producer & QA Lead**
 
-## Selected work
+I lead Roblox game production, build playtest programs, and make tools that help teams get a game ready for release.
 
-### Orbit Workbench
+## Production and playtesting
 
-[Browse Orbit Workbench](https://github.com/samehmp4/orbit-workbench), an offline portfolio demo with a playable browser maze, a sample staff case queue, and a campaign dashboard.
+At **REACT Studios**, I served as interim project manager and built the QA program from scratch. I led about 200 volunteer testers, set standards for playtest evidence, and managed the handoff from a reproducible report through developer triage and retesting.
 
-### roblox-ts compiler
+## Selected projects
 
-A patch for [issue #3071](https://github.com/roblox-ts/roblox-ts/issues/3071) removes comments attached to TypeScript statements that disappear during compilation. It preserves Luau directives and standalone comments in the generated code.
+- **Oddity Rush.** I designed the crew lobby and dispatch flow that get players into their first co-op postal run. [MirthTrail Studios project page](https://bluehoursgroup.com/studios/mirthtrail/#projects)
+- **Sundered Horizon.** I directed early production across world design, animation, and gameplay systems. [Studio Voltra project page](https://bluehoursgroup.com/studios/voltra/#projects)
+- **District: Miravela.** I defined the launch scope for player progression, dispatch, and case management. [Local Hours project page](https://bluehoursgroup.com/studios/local-hours/#projects)
 
-[Review upstream pull request #3131](https://github.com/roblox-ts/roblox-ts/pull/3131). The patch passed 14 emission tests, 243 compiler project checks, and 874 Lune runtime tests.
+## Try my work
 
-A second fix corrects how callbacks capture variables declared in `for` loop initializers. [Review upstream pull request #3132](https://github.com/roblox-ts/roblox-ts/pull/3132).
-
-## Technical focus
-
-- **Roblox and Luau** — game systems, creator tooling, and Studio workflows
-- **Game QA** — bug reproduction, regression testing, and playtest verification
-- **Web games** — keyboard controls, accessible interfaces, and browser verification
+**Orbit Workbench** is a playable browser arcade and a public demo of staff and campaign workflows. [Open the repository](https://github.com/samehmp4/orbit-workbench)
