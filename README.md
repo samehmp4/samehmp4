@@ -14,6 +14,8 @@ A patch for [issue #3071](https://github.com/roblox-ts/roblox-ts/issues/3071) re
 
 [Review upstream pull request #3131](https://github.com/roblox-ts/roblox-ts/pull/3131). The patch passed 14 emission tests, 243 compiler project checks, and 874 Lune runtime tests.
 
+A second fix corrects how callbacks capture variables declared in `for` loop initializers. [Review upstream pull request #3132](https://github.com/roblox-ts/roblox-ts/pull/3132).
+
 ## Technical focus
 
 - **Roblox and Luau** — game systems, creator tooling, and Studio workflows
