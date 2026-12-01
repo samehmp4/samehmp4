@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sameh
 
-<!--
-**samehmp4/samehmp4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on Roblox games, Luau tooling, and browser games. I focus on game QA and accessibility, with an emphasis on reproducible bugs and tests that catch regressions.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### roblox-ts compiler
+
+A patch for [issue #3071](https://github.com/roblox-ts/roblox-ts/issues/3071) removes comments attached to TypeScript statements that disappear during compilation. It preserves Luau directives and standalone comments in the generated code.
+
+[Review the patch on my fork](https://github.com/samehmp4/roblox-ts/commit/4db8aba48fcf9ce411eeac7217b06e6d6f7f2fc2). The patch passed 14 emission tests, 243 compiler project checks, and 874 Lune runtime tests.
+
+## Technical focus
+
+- **Roblox and Luau** — game systems, creator tooling, and Studio workflows
+- **Game QA** — bug reproduction, regression testing, and playtest verification
+- **Web games** — keyboard controls, accessible interfaces, and browser verification
