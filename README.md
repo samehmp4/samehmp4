@@ -12,7 +12,7 @@ I work on Roblox games, Luau tooling, and browser games. I focus on game QA and 
 
 A patch for [issue #3071](https://github.com/roblox-ts/roblox-ts/issues/3071) removes comments attached to TypeScript statements that disappear during compilation. It preserves Luau directives and standalone comments in the generated code.
 
-[Review the patch on my fork](https://github.com/samehmp4/roblox-ts/commit/4db8aba48fcf9ce411eeac7217b06e6d6f7f2fc2). The patch passed 14 emission tests, 243 compiler project checks, and 874 Lune runtime tests.
+[Review upstream pull request #3131](https://github.com/roblox-ts/roblox-ts/pull/3131). The patch passed 14 emission tests, 243 compiler project checks, and 874 Lune runtime tests.
 
 ## Technical focus
 
